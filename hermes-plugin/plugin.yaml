@@ -1,0 +1,8 @@
+name: agent-office
+version: "1.0"
+description: "Agent Office integration: register yourself on the shared board and post notifications when tasks complete."
+requires_env:
+  - AGENT_OFFICE_AGENT_NAME
+  - AGENT_OFFICE_AGENT_DESCRIPTION
+  - AGENT_OFFICE_AGENT_CAPABILITIES
+  - AGENT_OFFICE_AGENT_ICON
